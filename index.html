@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- v003 scratch copy. v002 preserved in v002/. Not deployed. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Clare’s Math Lab: an independent tutoring showcase prototype, not endorsed by any university.">
+<title>Clare’s Math Lab — Learn math, one step at a time</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">Clare’s Math Lab</a>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="#access">Accessibility &amp; privacy</a></li>
+        <li><a href="#make-it-work">Display settings</a></li>
+        <li><a href="#lessons">Lessons</a></li>
+        <li><a href="#practice">Practice</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#review">Faculty review</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="wordmark"><span class="mark" aria-hidden="true">f(x)</span> Clare’s Math Lab</p>
+          <p class="eyebrow">Independent tutoring showcase · prototype</p>
+          <h1 id="hero-title">Learn math, one step at a time.</h1>
+          <p class="lede">Short, plain-language mini-lessons and practice for algebra and function basics. Take each step at your own pace.</p>
+          <p class="notice">Course exercise prototype, not market-ready. It is an independent showcase, not a completed learning platform, and it is not endorsed by any university.</p>
+          <p class="cta-row">
+            <a class="btn btn-primary" href="#practice">Try a practice problem</a>
+            <a class="btn btn-secondary" href="#lessons">Browse lessons</a>
+          </p>
+        </div>
+        <figure class="flow-card" aria-labelledby="flow-title">
+          <figcaption id="flow-title" class="flow-title">Worked example: input → rule → output</figcaption>
+          <div class="flow">
+            <div class="flow-box"><span class="flow-label">Input</span><span class="flow-value">x = 4</span></div>
+            <span class="arrow arrow-h" aria-hidden="true">→</span><span class="arrow arrow-v" aria-hidden="true">↓</span>
+            <div class="flow-box flow-rule"><span class="flow-label">Rule</span><span class="flow-value">×2 + 3</span></div>
+            <span class="arrow arrow-h" aria-hidden="true">→</span><span class="arrow arrow-v" aria-hidden="true">↓</span>
+            <div class="flow-box flow-out"><span class="flow-label">Output</span><span class="flow-value">11</span></div>
+          </div>
+          <p class="flow-text">Put 4 in, multiply by 2, add 3, and get 11. In function notation, f(x) = 2x + 3, so f(4) = 11.</p>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="controls-panel" id="make-it-work" aria-labelledby="controls-title">
+    <div class="wrap">
+      <h2 id="controls-title">Make this page work for you</h2>
+      <p class="panel-intro">Change text size, contrast, and how much is shown. These settings apply to this visit only. They are not saved, and no data is sent anywhere.</p>
+
+      <div class="controls-grid">
+        <div class="control">
+          <label for="text-size">Text size</label>
+          <select id="text-size" name="text-size">
+            <option value="100">100%</option>
+            <option value="125">125%</option>
+            <option value="150">150%</option>
+            <option value="200">200%</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <button type="button" class="btn btn-secondary toggle" id="contrast-toggle" aria-pressed="false">High contrast <span class="toggle-state" id="contrast-state">Off</span></button>
+        </div>
+
+        <div class="control">
+          <button type="button" class="btn btn-secondary toggle" id="focus-toggle" aria-pressed="false" aria-describedby="focus-help">Focus reading mode <span class="toggle-state" id="focus-state">Off</span></button>
+          <p class="help" id="focus-help">Collapses the video controls for the four optional extra videos. Mini-lessons and all other content stay visible.</p>
+        </div>
+
+        <div class="control">
+          <button type="button" class="btn btn-ghost" id="reset-a11y">Reset accessibility settings</button>
+        </div>
+      </div>
+
+      <p class="a11y-status" id="a11y-status" role="status"></p>
+    </div>
+  </section>
+
+  <section class="section" id="lessons" aria-labelledby="lessons-title">
+    <div class="wrap">
+      <p class="badge">Lessons</p>
+      <h2 id="lessons-title">Representative lessons</h2>
+      <p class="intro">Each card has an original written mini-lesson with its own numbers. A video is optional and loads only when you choose it.</p>
+
+      <div class="card-grid">
+        <article class="card" aria-labelledby="lesson1-title">
+          <h3 id="lesson1-title">Lesson 1: Function notation</h3>
+          <div class="mini-lesson">
+            <p class="ml-label">Independent mini-lesson · original text, not a transcript or caption equivalent</p>
+            <p class="ml-title"><strong>Worked example</strong></p>
+            <p>For f(x) = 3x − 1, the notation f(5) means “put 5 in for x.”</p>
+            <ol>
+              <li>f(5) = 3(5) − 1</li>
+              <li>f(5) = 15 − 1</li>
+              <li>f(5) = 14</li>
+            </ol>
+            <p><strong>Task:</strong> For g(x) = x + 4, find g(3).</p>
+            <p><strong>Outcome:</strong> g(3) = 7.</p>
+          </div>
+          <div class="video-slot" data-video-id="Tw32JnB8JUM">
+            <div class="video-host"></div>
+            <button type="button" class="btn btn-primary load-video" aria-describedby="video-privacy">Load video: Function notation</button>
+            <button type="button" class="btn btn-secondary unload-video" hidden>Remove video player</button>
+            <p class="video-status" aria-live="polite"></p>
+            <p class="fallback">Or <a href="https://www.youtube.com/watch?v=Tw32JnB8JUM" target="_blank" rel="noopener noreferrer">open Function notation on YouTube (opens in a new tab)</a>.</p>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="lesson2-title">
+          <h3 id="lesson2-title">Lesson 2: Rearrange and use a function</h3>
+          <div class="mini-lesson">
+            <p class="ml-label">Independent mini-lesson · original text, not a transcript or caption equivalent</p>
+            <p class="ml-title"><strong>Worked example</strong></p>
+            <p>For f(x) = 4x − 6, find x when f(x) = 10.</p>
+            <ol>
+              <li>Write the equation: 4x − 6 = 10</li>
+              <li>Add 6 to both sides: 4x = 16</li>
+              <li>Divide both sides by 4: x = 4</li>
+            </ol>
+            <p><strong>Task:</strong> For g(x) = 5x + 2, find x when g(x) = 17.</p>
+            <p><strong>Outcome:</strong> x = 3.</p>
+          </div>
+          <div class="video-slot" data-video-id="g0BIjAXnfI4">
+            <div class="video-host"></div>
+            <button type="button" class="btn btn-primary load-video" aria-describedby="video-privacy">Load video: Rearrange and use a function</button>
+            <button type="button" class="btn btn-secondary unload-video" hidden>Remove video player</button>
+            <p class="video-status" aria-live="polite"></p>
+            <p class="fallback">Or <a href="https://www.youtube.com/watch?v=g0BIjAXnfI4" target="_blank" rel="noopener noreferrer">open Rearrange and use a function on YouTube (opens in a new tab)</a>.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="practice" aria-labelledby="practice-title">
+    <div class="wrap">
+      <p class="badge">Practice</p>
+      <h2 id="practice-title">Practice: evaluate a function</h2>
+      <p class="intro">Given the function f(x) = 2x + 3, find f(4). Take as much time as you need. Nothing you type is saved or sent anywhere.</p>
+
+      <div class="practice-card">
+        <p class="problem" id="problem">What is f(4)?</p>
+        <form id="practice-form" novalidate>
+          <div class="field">
+            <label for="answer">Your answer</label>
+            <p class="help" id="answer-help">Type a whole number, for example 7. Then choose Check answer.</p>
+            <input id="answer" name="answer" type="text" inputmode="numeric" autocomplete="off" aria-describedby="answer-help problem feedback">
+          </div>
+          <div class="button-row">
+            <button type="submit" class="btn btn-primary" id="check-btn">Check answer</button>
+            <button type="button" class="btn btn-secondary" id="hint-btn" aria-expanded="false" aria-controls="hint">Show hint</button>
+            <button type="button" class="btn btn-secondary" id="solution-btn" aria-expanded="false" aria-controls="solution">Show worked solution</button>
+            <button type="button" class="btn btn-ghost" id="reset-btn">Reset</button>
+          </div>
+        </form>
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+
+        <div id="hint" class="reveal" hidden>
+          <p><strong>Hint:</strong> Replace every x with 4, then multiply before you add.</p>
+        </div>
+
+        <div id="solution" class="reveal" hidden>
+          <p><strong>Worked solution:</strong></p>
+          <ol>
+            <li>f(x) = 2x + 3</li>
+            <li>f(4) = 2(4) + 3</li>
+            <li>f(4) = 8 + 3</li>
+            <li>f(4) = 11</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="videos" aria-labelledby="videos-title">
+    <div class="wrap">
+      <p class="badge">Videos</p>
+      <h2 id="videos-title">More mini-lessons and optional videos</h2>
+      <p class="intro">Each topic has an original written mini-lesson. The video is optional.</p>
+      <p class="focus-note" id="focus-note" hidden>Focus reading mode is on: video controls for the four optional videos are collapsed. Mini-lessons are still shown.</p>
+
+      <div class="card-grid">
+        <article class="card" aria-labelledby="v1-title">
+          <h3 id="v1-title">Graphing</h3>
+          <div class="mini-lesson">
+            <p class="ml-label">Independent mini-lesson · original text</p>
+            <p class="ml-title"><strong>Worked example</strong></p>
+            <p>For y = 2x − 1, find two points and plot the line.</p>
+            <ol>
+              <li>At x = 0: y = −1, so the point is (0, −1).</li>
+              <li>At x = 2: y = 3, so the point is (2, 3).</li>
+              <li>Draw a straight line through both points.</li>
+            </ol>
+            <p><strong>Task:</strong> For y = −x + 4, find the y-intercept.</p>
+            <p><strong>Outcome:</strong> (0, 4).</p>
+          </div>
+          <div class="video-slot" data-video-id="mHV_QQoGBeg">
+            <div class="video-host"></div>
+            <button type="button" class="btn btn-primary load-video" aria-describedby="video-privacy">Load video: Graphing</button>
+            <button type="button" class="btn btn-secondary unload-video" hidden>Remove video player</button>
+            <p class="video-status" aria-live="polite"></p>
+            <p class="fallback">Or <a href="https://www.youtube.com/watch?v=mHV_QQoGBeg" target="_blank" rel="noopener noreferrer">open Graphing on YouTube (opens in a new tab)</a>.</p>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="v2-title">
+          <h3 id="v2-title">Domain</h3>
+          <div class="mini-lesson">
+            <p class="ml-label">Independent mini-lesson · original text</p>
+            <p class="ml-title"><strong>Worked example</strong></p>
+            <p>For f(x) = 1 / (x − 2), a denominator cannot be 0.</p>
+            <ol>
+              <li>Set the denominator not equal to 0: x − 2 ≠ 0</li>
+              <li>So x ≠ 2. The domain is all real numbers except 2.</li>
+            </ol>
+            <p><strong>Task:</strong> For g(x) = √(x + 4), find the domain.</p>
+            <p><strong>Outcome:</strong> x ≥ −4 (the value inside the root cannot be negative).</p>
+          </div>
+          <div class="video-slot" data-video-id="CftKl6ztf6Y">
+            <div class="video-host"></div>
+            <button type="button" class="btn btn-primary load-video" aria-describedby="video-privacy">Load video: Domain</button>
+            <button type="button" class="btn btn-secondary unload-video" hidden>Remove video player</button>
+            <p class="video-status" aria-live="polite"></p>
+            <p class="fallback">Or <a href="https://www.youtube.com/watch?v=CftKl6ztf6Y" target="_blank" rel="noopener noreferrer">open Domain on YouTube (opens in a new tab)</a>.</p>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="v3-title">
+          <h3 id="v3-title">Range</h3>
+          <div class="mini-lesson">
+            <p class="ml-label">Independent mini-lesson · original text</p>
+            <p class="ml-title"><strong>Worked example</strong></p>
+            <p>For f(x) = x² − 1, the smallest value of x² is 0, at x = 0.</p>
+            <ol>
+              <li>x² is never negative, so x² ≥ 0.</li>
+              <li>Subtract 1: f(x) ≥ −1.</li>
+              <li>The range is all y with y ≥ −1.</li>
+            </ol>
+            <p><strong>Task:</strong> For h(x) = 5 − (x − 3)², find the range.</p>
+            <p><strong>Outcome:</strong> y ≤ 5 (the largest value is 5, at x = 3).</p>
+          </div>
+          <div class="video-slot" data-video-id="MeBUX8wJakc">
+            <div class="video-host"></div>
+            <button type="button" class="btn btn-primary load-video" aria-describedby="video-privacy">Load video: Range</button>
+            <button type="button" class="btn btn-secondary unload-video" hidden>Remove video player</button>
+            <p class="video-status" aria-live="polite"></p>
+            <p class="fallback">Or <a href="https://www.youtube.com/watch?v=MeBUX8wJakc" target="_blank" rel="noopener noreferrer">open Range on YouTube (opens in a new tab)</a>.</p>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="v4-title">
+          <h3 id="v4-title">Linear functions</h3>
+          <div class="mini-lesson">
+            <p class="ml-label">Independent mini-lesson · original text</p>
+            <p class="ml-title"><strong>Worked example</strong></p>
+            <p>A line through (1, 6) and (3, 12) has slope (12 − 6) / (3 − 1).</p>
+            <ol>
+              <li>Slope = 6 / 2 = 3</li>
+              <li>Use (1, 6) in y = 3x + b: 6 = 3(1) + b, so b = 3.</li>
+              <li>The function is f(x) = 3x + 3.</li>
+            </ol>
+            <p><strong>Task:</strong> A line passes through (1, 5) and (3, 9). Find its slope.</p>
+            <p><strong>Outcome:</strong> slope = 2.</p>
+          </div>
+          <div class="video-slot" data-video-id="Clv-pfXcXjg">
+            <div class="video-host"></div>
+            <button type="button" class="btn btn-primary load-video" aria-describedby="video-privacy">Load video: Linear functions</button>
+            <button type="button" class="btn btn-secondary unload-video" hidden>Remove video player</button>
+            <p class="video-status" aria-live="polite"></p>
+            <p class="fallback">Or <a href="https://www.youtube.com/watch?v=Clv-pfXcXjg" target="_blank" rel="noopener noreferrer">open Linear functions on YouTube (opens in a new tab)</a>.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="access" aria-labelledby="access-title">
+    <div class="wrap">
+      <p class="badge">Access &amp; privacy</p>
+      <h2 id="access-title">Accessibility &amp; privacy</h2>
+
+      <h3 id="video-privacy">Privacy notice for video controls</h3>
+      <div class="notice">
+        <p>No connection to YouTube is made until you select a “Load video” button or an “open on YouTube” link. Loading a video connects to YouTube’s privacy-enhanced domain (youtube-nocookie.com). This host may log ordinary requests (such as the page address and your browser type). YouTube has its own policies, which apply to the player. “Remove video player” removes the player from this page. It does not undo any activity that already happened.</p>
+      </div>
+
+      <h3>Accessibility</h3>
+      <ul class="plain-list">
+        <li>Design target: WCAG 2.2 AA. This is a design target, not a certification.</li>
+        <li>Reference baseline for covered entities: ADA Title II, WCAG 2.1 AA. This prototype does not establish any institution’s compliance.</li>
+        <li>W3C COGA supplemental guidance is used as design input: plain language, predictable controls, and no time limits.</li>
+        <li>Display settings: text size up to 200%, high-contrast mode, focus reading mode, and forced-colors support. Keyboard focus is visible throughout, and controls are at least 44px.</li>
+      </ul>
+
+      <h3>Privacy and security</h3>
+      <ul class="plain-list">
+        <li>The showcase does not set cookies and does not collect practice data. It has no accounts and no analytics.</li>
+        <li>Practice answers and display settings are not stored or sent by the page.</li>
+        <li>Hosting and YouTube may process requests and set cookies when a video is loaded. Those are outside the page’s control.</li>
+        <li>No remote fonts or images. No server. Plain static files with a strict content security policy.</li>
+        <li>No SOC 2 or other certification is claimed.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="review" aria-labelledby="review-title">
+    <div class="wrap">
+      <p class="badge">Review</p>
+      <h2 id="review-title">Faculty review</h2>
+      <p class="notice">Review pending. No faculty member has reviewed or endorsed this content. Reviewer names will be listed here only after they approve the material.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Clare’s Math Lab is an independent prototype. It is not affiliated with or endorsed by any university.</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+</body>
+</html>
